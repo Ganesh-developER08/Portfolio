@@ -143,21 +143,6 @@ const About = () => {
                     </p>
                     <p className="text-blue-400 font-semibold">Android Developer</p>
                   </div>
-                  {/* Floating Icons */}
-                  <motion.div
-                    animate={{ y: [0, -10, 0] }}
-                    transition={{ duration: 2, repeat: Infinity }}
-                    className="absolute top-4 right-4 w-12 h-12 bg-green-500/20 rounded-lg flex items-center justify-center backdrop-blur-sm border border-green-500/30"
-                  >
-                    <span className="text-2xl">⚛️</span>
-                  </motion.div>
-                  <motion.div
-                    animate={{ y: [0, -10, 0] }}
-                    transition={{ duration: 2, repeat: Infinity, delay: 0.3 }}
-                    className="absolute bottom-4 left-4 w-12 h-12 bg-blue-500/20 rounded-lg flex items-center justify-center backdrop-blur-sm border border-blue-500/30"
-                  >
-                    <span className="text-2xl">📱</span>
-                  </motion.div>
                 </div>
               </div>
             </div>
