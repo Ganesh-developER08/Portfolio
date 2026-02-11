@@ -23,3 +23,11 @@ dist-ssr
 *.sln
 *.sw?
 
+# AWS Key Files (IMPORTANT: Never commit these!)
+*.pem
+*.ppk
+
+# Environment files
+.env
+.env.local
+.env.production
